@@ -1,0 +1,8 @@
+name = "zaguu-landing"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+# This connects your code to the database
+[[kv_namespaces]]
+binding = "KV_BINDING"
+id = "095ef0eb9a1a46ee90e76e48380bccb0"
